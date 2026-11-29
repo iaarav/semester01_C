@@ -1,0 +1,9 @@
+.DS_Store
+a
+a.out
+*.o
+*.dSYM/
+~$*.docx
+
+/semester 01/lectures/
+/semester 01/test/
