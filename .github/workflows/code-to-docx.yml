@@ -47,6 +47,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "The generated document is already up to date."
           else
-            git commit -m "Update generated code document [skip ci]"
+            git commit -m "Updated .docx file with last pushed code"
             git push
           fi
