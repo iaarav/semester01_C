@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 
 int main() {
   char str1[100];
@@ -14,7 +15,10 @@ int main() {
     str2[i] = str1[i];
   }
 
-  printf("The copied string is: %s\n\n", str2);
+  printf("The copied string without using string functions is: %s\n\n", str2);
+
+  strcpy(str1, str2);
+  printf("The copied string using string functions is: %s\n\n", str2);
 
   return 0;
 }
