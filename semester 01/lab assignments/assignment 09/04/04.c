@@ -2,7 +2,7 @@
 
 int isPrime(long n);
 
-int main(void) {
+int main() {
   int n, count = 0;
 
   printf("how many prime numbers do you want? ");

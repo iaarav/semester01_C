@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-void showCounts(void);
+void showCounts();
 
-int main(void) {
+int main() {
   extern int total;
 
   for (int i = 1; i <= 3; i++) {
@@ -15,7 +15,7 @@ int main(void) {
   return 0;
 }
 
-void showCounts(void) {
+void showCounts() {
   // Both locals live for this call. Without an initializer their values are indeterminate.
   auto int a = 0;      // usually on the stack
   register int r = 0;  // requests a CPU register, the compiler decides

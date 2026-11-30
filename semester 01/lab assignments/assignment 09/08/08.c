@@ -2,7 +2,7 @@
 
 int fib(int n);
 
-int main(void) {
+int main() {
   int n;
 
   printf("how many terms of the Fibonacci series do you want? ");

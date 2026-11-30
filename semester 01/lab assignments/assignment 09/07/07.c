@@ -2,7 +2,7 @@
 
 int sumDigits(int n);
 
-int main(void) {
+int main() {
   int n;
 
   printf("enter a number: ");

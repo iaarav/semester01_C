@@ -1,9 +1,8 @@
-#include <limits.h>
 #include <stdio.h>
 
 void convert(int n, int base);
 
-int main(void) {
+int main() {
   int n;
 
   printf("enter a decimal number: ");
@@ -21,7 +20,7 @@ int main(void) {
 
 void convert(int n, int base) {
   char digits[] = "0123456789ABCDEF";
-  char arr[sizeof(int) * CHAR_BIT];
+  char arr[32];
   int i = 0;
 
   if (n < 0)

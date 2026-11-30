@@ -3,7 +3,7 @@
 void swapWithTemp(int *a, int *b);
 void swapWithoutTemp(int *a, int *b);
 
-int main(void) {
+int main() {
   int a, b;
 
   printf("enter first number: ");

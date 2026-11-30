@@ -2,7 +2,7 @@
 
 long factorial(int n);
 
-int main(void) {
+int main() {
   int n;
 
   printf("enter a non-negative number: ");

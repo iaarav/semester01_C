@@ -2,7 +2,7 @@
 
 long hcf(long a, long b);
 
-int main(void) {
+int main() {
   int a, b;
 
   printf("enter first number: ");

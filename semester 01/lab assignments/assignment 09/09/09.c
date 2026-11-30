@@ -2,7 +2,7 @@
 
 long ways(int n);
 
-int main(void) {
+int main() {
   int n;
 
   printf("Factorial, Fibonacci and counting ways down stairs can all use recursion.\n");
