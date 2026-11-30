@@ -2,8 +2,9 @@
 
 void showCounts();
 
+extern int total;  // declared here so both functions can use it
+
 int main() {
-  extern int total;
 
   for (int i = 1; i <= 3; i++) {
     printf("call %d\n", i);
@@ -22,7 +23,6 @@ void showCounts() {
 
   // These two have storage for the whole program and start at 0 by default.
   static int s;      // only visible in this block, keeps its value between calls
-  extern int total;  // refers to the file-level variable defined below
 
   printf("before: auto = %d, register = %d, static = %d, extern = %d\n", a, r, s, total);
   a++;
@@ -32,4 +32,4 @@ void showCounts() {
   printf("after:  auto = %d, register = %d, static = %d, extern = %d\n", a, r, s, total);
 }
 
-int total;  // definition with external linkage, stored in static storage like s
+int total;

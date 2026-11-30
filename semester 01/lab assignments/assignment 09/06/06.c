@@ -14,18 +14,12 @@ int main() {
   return 0;
 }
 
-long lcm(long a, long b) {
-  if (a == 0 || b == 0)
-    return 0;
+int hcf(int a, int b) {
+  if (b == 0)
+    return a;
 
-  if (a < 0)
-    a = -a;
-  if (b < 0)
-    b = -b;
+  return hcf(b, a % b);
+}
 
-  long i = 1;
-  while ((a * i) % b != 0)
-    i++;
-
-  return a * i;
+long lcm(long a, long b) { return (a * b) / (hcf(a, b)); 
 }

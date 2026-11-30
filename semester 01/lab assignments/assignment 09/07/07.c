@@ -13,14 +13,6 @@ int main() {
 }
 
 int sumDigits(int n) {
-  int sum = 0;
-
-  while (n != 0) {
-    sum += n % 10;
-    n /= 10;
-  }
-
-  if (sum < 0)
-    sum = -sum;
-  return sum;
+    if (n==0) return 0;
+    return (n%10) + sumDigits(n/10);
 }

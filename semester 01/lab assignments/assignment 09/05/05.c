@@ -19,15 +19,7 @@ int main() {
 }
 
 long hcf(long a, long b) {
-  if (a < 0)
-    a = -a;
-  if (b < 0)
-    b = -b;
+    if (b == 0) return a;
 
-  while (b != 0) {
-    long remainder = a % b;
-    a = b;
-    b = remainder;
-  }
-  return a;
+    return hcf(b, a%b);
 }
